@@ -3,998 +3,255 @@
 # ✨ IndiVeya
 ### Discover. Explore. Belong.
 
-**A community-powered discovery and lifestyle platform for India.**
+**One platform to discover places, experiences, events, stories and everything worth exploring across India.**
 
-![Status](https://img.shields.io/badge/STATUS-ONGOING%20PROJECT-orange?style=for-the-badge)
-![Stage](https://img.shields.io/badge/STAGE-PLANNING%20%26%20DEVELOPMENT-blue?style=for-the-badge)
-![Built for](https://img.shields.io/badge/BUILT%20FOR-INDIA-138808?style=for-the-badge)
+![Stage](https://img.shields.io/badge/Stage-Idea%20%26%20Product%20Planning-orange?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-All--in--one%20Discovery-7c3aed?style=for-the-badge)
+![Made for](https://img.shields.io/badge/Made%20for-India-138808?style=for-the-badge)
 
-> 🚧 **ONGOING PROJECT — WORK IN PROGRESS**  
-> IndiVeya is currently being planned and built. Functionality will be implemented, tested and checked off in this README as development progresses.
-
-<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1600&q=85" alt="City skyline at twilight" width="100%" />
-
-*One platform. Many stories. Endless places to discover.*
+*One app. Every kind of explorer. Endless things to discover.*
 
 </div>
 
 ---
 
-## 🌏 1. The idea behind IndiVeya
+## 🌏 What is IndiVeya?
 
-IndiVeya is more than a travel website, city guide or traditional blogging platform. It is a **connected Indian discovery ecosystem** bringing together:
+IndiVeya is a planned, all-in-one discovery and exploration platform designed for **everyone** — not just tourists or travel enthusiasts.
 
-- 🍜 **Food & Cafes** — restaurants, street food, regional cuisines and hidden food spots.
-- 🏛️ **Places to Visit** — heritage, monuments, nature, adventure and attractions.
-- 📍 **Locations** — cities, neighbourhoods, markets, streets and local areas.
-- 👗 **Fashion** — boutiques, shopping, designers, trends and styling inspiration.
-- 🌿 **Lifestyle** — wellness, events, activities, leisure and local experiences.
-- ✍️ **Blogs & Stories** — guides, reviews, recommendations and real experiences shared by editors and community contributors.
+Whether someone is looking for a nearby cafe, planning a family outing, discovering a shopping destination, finding a weekend event, reading about a hidden gem, or exploring a new city, IndiVeya aims to bring that journey together in one place.
 
-A visitor might read a blog about the best cafes in Jaipur, click a cafe mentioned in the article, open its dedicated location page, view it on the map, discover nearby places and save it for later.
+Today, discovering something often means moving between different apps: finding inspiration on social media, searching for the address on a map, checking practical details elsewhere, and looking for reviews or nearby options on another platform.
 
-**That connected journey is the heart of IndiVeya.**
+**IndiVeya's vision is to make discovery feel connected and effortless.**
 
-### The core experience
+> Find something interesting. Understand it. See how to get there. Explore what is nearby. Save it for later.
+
+## 🎯 What people can discover
+
+| Category | Discoveries |
+|---|---|
+| 📍 **Places & travel** | Tourist attractions, heritage sites, nature spots, cities, neighbourhoods and hidden gems |
+| 🍜 **Food & cafes** | Restaurants, cafes, street food, bakeries, local cuisines and food experiences |
+| 🛍️ **Shopping & fashion** | Markets, boutiques, local stores, designers, fashion and styling inspiration |
+| 🌿 **Lifestyle & experiences** | Wellness, leisure, activities, entertainment and things to do |
+| 🎟️ **Events & happenings** | Exhibitions, concerts, workshops, festivals, fairs, local events and activities |
+| ✍️ **Blogs & stories** | Travel guides, recommendations, reviews, local stories and personal experiences |
+
+IndiVeya is for everyday discovery as well as trip planning. Users should be able to explore their own neighbourhood just as easily as a destination across India.
+
+## 👥 One app for everyone
+
+IndiVeya is designed for people with different interests, ages and reasons to explore.
+
+- **Students:** affordable cafes, hangout spots, events and activities.
+- **Friends and couples:** restaurants, experiences, shopping and places to spend time.
+- **Families:** family-friendly outings, attractions, events and weekend plans.
+- **Travellers:** destinations, local experiences, itineraries and useful place information.
+- **Local residents:** nearby discoveries, markets, hidden gems and community recommendations.
+- **Creators and contributors:** a place to share useful guides, stories and recommendations.
+- **Local businesses and organizers:** an opportunity to make their places, services and events discoverable.
+
+The experience should remain simple: people can come with different needs without having to learn a complicated platform.
+
+## 💡 The problem IndiVeya wants to solve
+
+Discovery is fragmented. Inspiration, practical information, location details, events and recommendations often live in separate places.
+
+IndiVeya aims to connect these parts:
+
+- **Inspiration to information:** move from a story, photo or recommendation to a useful place or event page.
+- **Information to location:** see the address, map and distance where location data is available.
+- **One discovery to another:** find nearby places, related experiences and relevant stories.
+- **Discovery to planning:** save places and events into personal collections or a notebook.
+- **Community to discovery:** explore recommendations and stories contributed by people who know the place.
+
+IndiVeya is not intended to replace every specialist service. Its goal is to provide a connected discovery experience and make the next step clear.
+
+## ✨ The connected IndiVeya experience
+
+A user might discover a weekend exhibition through a story, open its event page, check the venue and distance, explore nearby cafes, and save both the event and cafe for later.
+
+Another user might read a Jaipur food guide, open a cafe mentioned in it, see the location on a map, discover nearby attractions and save the places for a future visit.
 
 ```mermaid
 flowchart TD
-    A["✨ OPEN INDIVEYA"] --> B["Discover the homepage"]
-    B --> C{"What do you want to explore?"}
-    C --> D["🍜 Food & Cafes"]
-    C --> E["🏛️ Places to Visit"]
-    C --> F["📍 Locations"]
-    C --> G["👗 Fashion"]
-    C --> H["🌿 Lifestyle"]
-    C --> I["✍️ Blogs & Stories"]
-    D --> J["Read a story or open a place"]
-    E --> J
-    F --> J
-    G --> J
-    H --> J
-    I --> J
-    J --> K["Open the canonical location page"]
-    K --> L["Explore the place on the interactive map"]
-    L --> M["Find nearby places & related stories"]
-    M --> N["♡ Save it or add it to your notebook"]
-    N --> O["Experience it in the real world"]
+    A["Open IndiVeya"] --> B["Discover"]
+    B --> C["Places • Food • Shopping"]
+    B --> D["Events • Experiences"]
+    B --> E["Blogs • Stories"]
+    C --> F["Open a place or experience"]
+    D --> G["Open an event or activity"]
+    E --> H["Open a story"]
+    H --> F
+    H --> G
+    F --> I["Useful details • Distance • Map"]
+    G --> J["Event details • Date • Venue"]
+    I --> K["Nearby discoveries and related stories"]
+    J --> K
+    K --> L["Save • Collect • Plan"]
 ```
 
-## 🧭 2. Product pillars
+## 🧩 Core product pillars
 
-| Pillar | What it does |
+| Pillar | Experience |
 |---|---|
-| **Discover** | Browse categories, destinations, places and recommendations. |
-| **Read** | Explore editorial articles and community-created blogs. |
-| **Connect** | Open real locations mentioned inside stories. |
-| **Explore** | View places and nearby discoveries on an interactive map. |
-| **Contribute** | Write blogs and submit recommendations for editorial review. |
-| **Save** | Keep favourite articles and places in a personal collection. |
-| **Plan** | Organize ideas, notes and checklists in a personal notebook. |
+| **Discover** | Browse a visual discovery feed, categories, destinations and recommendations. |
+| **Search** | Find places, events, businesses, stories, cities and experiences from one search experience. |
+| **Know** | Understand useful details before deciding to visit or participate. |
+| **Explore** | Use maps, distance information, nearby discovery and connected recommendations. |
+| **Read** | Discover editorial guides and community stories connected to real places and experiences. |
+| **Save** | Keep favourite places, events and stories in personal collections. |
+| **Plan** | Organize discoveries, notes and checklists for outings or trips. |
+| **Contribute** | Share useful stories, guides and recommendations through a moderated publishing flow. |
 
-### What makes the experience special?
+## 🗺️ Place and event pages
 
-- A blog can link to multiple places.
-- A place can be mentioned in multiple blogs.
-- All references to the same real-world place lead to one canonical location record.
-- A location page links back to its related published stories.
-- The map displays that same location, rather than creating a duplicate marker for every article.
-- Users can discover places through articles, categories, search and the map.
+Each place or event should have a dedicated page that brings relevant information together.
 
----
+### Place pages may include
+- Name, category, description and photographs.
+- Address, city and map location.
+- Distance and estimated travel time when location and routing data are available.
+- Opening hours, contact details, website and price information when verified.
+- Useful visitor information and accessibility details where available.
+- Related blogs, recommendations and nearby discoveries.
+- Save, share and report-inaccurate-information actions.
 
-## 🖼️ 3. Visual direction & image inspiration
+### Event pages may include
+- Event name, description, category and images.
+- Date, start/end time and venue.
+- Organizer and official booking or information link, when available.
+- Location, map and distance information.
+- Event status and updates.
+- Related events and nearby places.
+- Save, share and report actions.
 
-**Chosen design direction: Hybrid Magazine + Discovery (Concept C).**
+Information such as opening hours, prices, event schedules and availability must be sourced and kept current. The platform should clearly distinguish verified information from community-submitted or unverified details.
 
-The interface should feel like a modern editorial magazine combined with a practical discovery platform: beautiful photography, clear typography, useful search, category browsing and map-led exploration.
+## ✍️ Stories connected to real discoveries
 
-<table>
-<tr>
-<td width="50%">
-<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Restaurant interior" width="100%" />
-<strong>🍜 Food & cafes</strong><br/><sub>Warm food and venue photography.</sub>
-</td>
-<td width="50%">
-<img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80" alt="Indian heritage architecture" width="100%" />
-<strong>🏛️ Places & heritage</strong><br/><sub>Architecture, monuments and destinations.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Fashion editorial" width="100%" />
-<strong>👗 Fashion</strong><br/><sub>Editorial styling, boutiques and fashion culture.</sub>
-</td>
-<td width="50%">
-<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Nature and travel landscape" width="100%" />
-<strong>🌿 Lifestyle & experiences</strong><br/><sub>Nature, leisure and experience-led stories.</sub>
-</td>
-</tr>
-</table>
+Blogs and stories are an important part of IndiVeya, not a separate disconnected section.
 
-> **Image note:** These Unsplash URLs are visual references/placeholders for the README and early design direction. Before production, select actual project images, verify their sources and applicable licence/terms, optimize them and store managed assets in the project's image/storage workflow. This is not yet a final approved asset library.
+A story can link to one or more canonical place or event records. A place can appear in multiple stories, and its page can show relevant published stories.
 
-### Design checklist
-- [ ] Create a distinctive IndiVeya wordmark and logo.
-- [ ] Finalize the colour palette: warm editorial base with modern discovery accents.
-- [ ] Define typography, spacing, buttons, cards and form styles.
-- [ ] Design responsive navigation and footer.
-- [ ] Create reusable image-led blog and location cards.
-- [ ] Design mobile, tablet and desktop layouts.
-- [ ] Add accessible contrast, focus states and readable text.
-- [ ] Optimize image sizes and responsive crops.
-- [ ] Add image fallbacks and empty states.
+**Story → Place or event → Map and useful details → Nearby discoveries → Save or plan**
 
----
+Community submissions should go through editorial review before becoming public. Platform editors can also publish official editorial content.
 
-## 🏠 4. Homepage — magazine meets discovery
+## 🧭 Discovery-first, not map-first
 
-- [ ] Responsive header, navigation and footer.
-- [ ] Hero section with IndiVeya identity and prominent search.
-- [ ] Search blogs, places, cities, categories and tags.
-- [ ] Six visual category entry points.
-- [ ] Featured editorial story.
-- [ ] Trending and latest published blogs.
-- [ ] Popular destinations and location cards.
-- [ ] Food and cafe discoveries.
-- [ ] Fashion and lifestyle inspiration.
-- [ ] Hidden gems and local recommendations.
-- [ ] Featured creators/authors.
-- [ ] Interactive India map preview.
-- [ ] Location-based discovery where permission is available.
-- [ ] Links from content cards to their detail pages.
-- [ ] Loading, empty, error and image-fallback states.
+The map is an important tool, but it should not define the entire product experience.
 
-## 🗂️ 5. Categories & discovery pages
+- Show useful place and event information directly on discovery cards.
+- Make distance easy to understand without forcing users to open a full map.
+- Offer a map when users want to understand the location or explore nearby options.
+- Connect map markers to the same place pages used across stories and search.
+- Support mobile-friendly map and list views.
 
-### 🍜 Food & Cafes
-- [ ] Restaurants and dining.
-- [ ] Cafes and coffee shops.
-- [ ] Street food and local food streets.
-- [ ] Desserts, bakeries and sweet shops.
-- [ ] Regional cuisines and local specialities.
-- [ ] Food experiences, guides and recommendations.
-- [ ] Cuisine/type filters and city filters.
+**Proposed map foundation:** Leaflet with OpenStreetMap, subject to attribution, licensing and tile-provider usage requirements.
 
-### 🏛️ Places to Visit
-- [ ] Historical monuments and heritage sites.
-- [ ] Religious and cultural places.
-- [ ] Nature, gardens and scenic destinations.
-- [ ] Adventure and outdoor activities.
-- [ ] Museums, galleries and attractions.
-- [ ] Hidden gems and lesser-known places.
+## 🧑‍🤝‍🧑 Community and publishing
 
-### 📍 Locations
-- [ ] Cities and towns.
-- [ ] Neighbourhoods and local areas.
-- [ ] Markets, streets and shopping districts.
-- [ ] Destination and regional guides.
+IndiVeya is planned around a hybrid editorial and community model.
 
-### 👗 Fashion
-- [ ] Boutiques and fashion stores.
-- [ ] Local designers and brands.
-- [ ] Shopping destinations and markets.
-- [ ] Fashion trends and styling.
-- [ ] Clothing and accessory recommendations.
+- **Visitors** can browse public discovery content.
+- **Contributors** can create drafts and submit stories or recommendations.
+- **Editors** can review submissions, request changes and approve content.
+- **Admins** can manage users, content, categories, reports and platform settings.
+- **Businesses and event organizers** may have future options to claim or manage their listings, subject to verification and moderation.
 
-### 🌿 Lifestyle
-- [ ] Wellness and self-care experiences.
-- [ ] Events, activities and entertainment.
-- [ ] Leisure and local experiences.
-- [ ] Everyday inspiration and recommendations.
+Community content should be useful, respectful and trustworthy. Moderation, reporting, ownership checks and clear content status are part of the product design.
 
-### ✍️ Blogs & Stories
-- [ ] Travel and destination guides.
-- [ ] Food reviews and recommendations.
-- [ ] Fashion and shopping stories.
-- [ ] Lifestyle articles.
-- [ ] Personal experiences and city guides.
-- [ ] Hidden-gem stories and local recommendations.
+## 🗂️ Initial discovery coverage
 
-- [ ] Reusable category page template.
-- [ ] Search, filters and sorting on category pages.
-- [ ] Related blogs and locations on category pages.
+The initial destination examples are **Agra, Jaipur, Delhi, Varanasi and Goa**.
 
----
+These are starting examples for planning and content modeling, not limits on the platform. The long-term vision is to support discovery across cities, towns and local communities throughout India.
 
-## ✍️ 6. Blogs & stories — the content engine
+## 🧱 Proposed technology direction
 
-### Public blog discovery
-- [ ] `/blogs` listing page.
-- [ ] Search by title, excerpt, content, author and tags.
-- [ ] Filter by category.
-- [ ] Filter by city/location.
-- [ ] Filter by tags.
-- [ ] Sort by latest.
-- [ ] Sort by popularity only when a reliable metric exists.
-- [ ] Featured and trending article sections.
-- [ ] Pagination or accessible load-more behaviour.
-- [ ] Blog cards with cover, title, excerpt, author and date.
-- [ ] Public visitors can read published blogs without signing in.
-- [ ] Draft, pending, rejected and archived blogs stay private.
+The following is a proposed stack for a future implementation. It is not a claim that these technologies or features are already deployed.
 
-### Blog detail page
-- [ ] `/blogs/:slug` detail page.
-- [ ] Article title, cover image and excerpt.
-- [ ] Author profile/name and contributor/editor attribution.
-- [ ] Published date and estimated reading time.
-- [ ] Formatted article body with headings and links.
-- [ ] Inline images and image gallery.
-- [ ] Categories and tags.
-- [ ] Clickable place references inside the article.
-- [ ] Linked place cards with a clear location-page action.
-- [ ] Related locations and related blogs.
-- [ ] Save/unsave article.
-- [ ] Share article.
-- [ ] Report inappropriate or inaccurate content.
-- [ ] Responsive and accessible reading experience.
-
-### Blog writing and editing
-- [ ] Authenticated writing page.
-- [ ] Enter title and unique slug.
-- [ ] Add summary/excerpt.
-- [ ] Upload cover image.
-- [ ] Write and format article content.
-- [ ] Add inline images/gallery.
-- [ ] Select categories and tags.
-- [ ] Search and link existing canonical locations.
-- [ ] Request a new location if a place does not exist.
-- [ ] Preview before submission.
-- [ ] Validate required fields and content.
-- [ ] Save draft.
-- [ ] Submit for editorial review.
-- [ ] Edit own drafts and `changes_requested` submissions.
-- [ ] Resubmit revised article.
-- [ ] View submission status and editor feedback.
-
----
-
-## 🧑‍🤝‍🧑 7. Editorial + community publishing
-
-IndiVeya uses a **hybrid publishing model**: platform-owned editorial content and community-submitted blogs.
-
-```mermaid
-flowchart TD
-    A["Create a blog"] --> B{"Who is publishing?"}
-    B --> C["Platform editor / admin"]
-    B --> D["Registered community contributor"]
-    C --> E["Save editorial draft"]
-    E --> F["Editor/admin publishes"]
-    D --> G["Save contributor draft"]
-    G --> H["Submit for review"]
-    H --> I["Editorial moderation queue"]
-    I --> J{"Review decision"}
-    J -->|Approve| K["Published"]
-    J -->|Request changes| L["Changes requested + editor note"]
-    L --> M["Contributor edits and resubmits"]
-    M --> I
-    J -->|Reject| N["Rejected with reason"]
-    K --> O["Visible to public"]
-    F --> O
-```
-
-### Editorial publishing
-- [ ] Editors/admins can create platform-owned articles.
-- [ ] Editors/admins can edit and preview editorial content.
-- [ ] Authorized editors/admins can publish and unpublish.
-- [ ] Editorial content can be archived.
-- [ ] Show accurate author/editor attribution.
-
-### Community publishing
-- [ ] Visitors can register as contributors.
-- [ ] Contributors can create drafts.
-- [ ] Contributors can submit blogs for review.
-- [ ] Contributors cannot directly publish community blogs.
-- [ ] Contributors can see their own submission status.
-- [ ] Contributors can edit drafts and submissions returned for changes.
-- [ ] Contributors can resubmit revised articles.
-- [ ] Contributors cannot edit another user's content.
-
-### Moderation statuses
-`draft` → `pending_review` → `published`
-
-Alternative review outcomes:
-- `changes_requested` → contributor revises → `pending_review`
-- `rejected` → remains non-public
-- `archived` → removed from public discovery
-
-- [ ] Admin/editor review queue.
-- [ ] Open and preview a submission.
-- [ ] Approve and publish.
-- [ ] Request changes with a clear note.
-- [ ] Reject with a reason.
-- [ ] Unpublish/archive where authorized.
-- [ ] Record reviewer, action, timestamp and notes.
-- [ ] Keep moderation history.
-- [ ] Show feedback/status to the contributor.
-- [ ] Enforce permissions in the database, not just the UI.
-
----
-
-## 📍 8. Locations — every place has one identity
-
-Every real-world place should have a **canonical location record** with a stable ID. A place mentioned in multiple blogs must resolve to that same record.
-
-### Location types
-- Restaurant
-- Cafe
-- Street-food place
-- Tourist attraction
-- Historical monument
-- Temple/religious site
-- Shopping store or market
-- Fashion boutique
-- Nature destination
-- Entertainment venue
-- City
-- Neighbourhood
-
-### Location discovery
-- [ ] `/explore` location discovery.
-- [ ] Search locations by name.
-- [ ] Filter by type/category.
-- [ ] Filter by city/region.
-- [ ] Location cards with available images and information.
-- [ ] Duplicate-place checks before adding a record.
-- [ ] Link each location card to its canonical detail page.
-
-### Location detail page
-- [ ] `/location/:slug` page.
-- [ ] Name and place type.
-- [ ] Cover image and image gallery.
-- [ ] Description and useful information.
-- [ ] Address and coordinates where available.
-- [ ] City/area information.
-- [ ] Opening hours only when sourced and verified.
-- [ ] Price information only when sourced and verified.
-- [ ] Contact/website links only when available and verified.
-- [ ] Map preview and full-map link.
-- [ ] Nearby places.
-- [ ] Published blogs mentioning this location.
-- [ ] Save/unsave and share actions.
-- [ ] Report incorrect place information.
-- [ ] Verification/source indicator where appropriate.
-
-### Blog ↔ location relationship
-- [ ] One blog can link to multiple locations.
-- [ ] One location can be linked from multiple blogs.
-- [ ] Implement many-to-many `blog_locations`.
-- [ ] Blog place links open the canonical location page.
-- [ ] Location pages list related published blogs.
-- [ ] Map markers use the same canonical location record.
-- [ ] New location requests can be reviewed before becoming trusted public records.
-- [ ] Avoid duplicate places created from separate article mentions.
-
----
-
-## 🗺️ 9. Interactive map
-
-**Map technology:** Leaflet + OpenStreetMap.
-
-- [ ] `/map` full map page.
-- [ ] Show available location markers across India.
-- [ ] Search for a city or place.
-- [ ] Filter markers by place type/category.
-- [ ] Filter by city/region.
-- [ ] Click marker to open a place preview.
-- [ ] Open canonical location detail from marker popup.
-- [ ] Highlight selected place.
-- [ ] Show nearby places.
-- [ ] Connect map results to location search/list results.
-- [ ] Responsive map/list experience for mobile.
-- [ ] Handle missing coordinates gracefully.
-- [ ] Include required OpenStreetMap attribution.
-- [ ] Respect tile-provider usage policies.
-- [ ] Provide external directions links where appropriate.
-- [ ] Do not claim live traffic/navigation unless supported by a real provider.
-
-### The connected discovery loop
-
-```mermaid
-flowchart LR
-    A["Blog article"] --> B["Linked place"]
-    B --> C["Canonical location page"]
-    C --> D["Map marker"]
-    D --> E["Nearby locations"]
-    E --> F["Related blogs"]
-    F --> A
-```
-
----
-
-## 🇮🇳 10. Initial destination dashboards
-
-The first curated destination set:
-
-### Agra
-- [ ] Taj Mahal
-- [ ] Agra Fort
-- [ ] Fatehpur Sikri
-- [ ] Mehtab Bagh
-
-### Jaipur
-- [ ] Hawa Mahal
-- [ ] Amber Fort
-- [ ] City Palace
-- [ ] Jantar Mantar
-
-### Delhi
-- [ ] India Gate
-- [ ] Red Fort
-- [ ] Qutub Minar
-- [ ] Humayun's Tomb
-
-### Varanasi
-- [ ] Dashashwamedh Ghat
-- [ ] Assi Ghat
-- [ ] Kashi Vishwanath Temple
-- [ ] Sarnath
-
-### Goa
-- [ ] Baga Beach
-- [ ] Palolem Beach
-- [ ] Aguada Fort
-- [ ] Basilica of Bom Jesus
-
-Each destination dashboard:
-- [ ] Destination overview.
-- [ ] Popular places.
-- [ ] Food and cafe recommendations.
-- [ ] Fashion/shopping and lifestyle discoveries where available.
-- [ ] Related blogs.
-- [ ] Destination map.
-- [ ] Search/filter within destination.
-- [ ] Links to canonical location pages.
-
-**The first five destinations are a starting point, not a limit.** IndiVeya is intended to expand across India.
-
----
-
-## 🔎 11. Global search
-- [ ] Search blogs and public locations.
-- [ ] Search cities and destinations.
-- [ ] Search categories and tags.
-- [ ] Distinguish article results from place results.
-- [ ] Filter by type, category and location.
-- [ ] Blog result opens blog detail.
-- [ ] Place result opens canonical location detail.
-- [ ] Map exploration is available from relevant location results.
-- [ ] Do not expose drafts, private profiles or pending content.
-- [ ] Provide no-results and error states.
-
----
-
-## 👤 12. Accounts, profiles and permissions
-
-### Visitor
-- [ ] Browse public blogs and locations without login.
-- [ ] Search categories and destinations.
-- [ ] Use the interactive map.
-- [ ] Use local favourites/notebook where supported.
-
-### Contributor
-- [ ] Register and sign in.
-- [ ] Manage own profile.
-- [ ] Create and save own drafts.
-- [ ] Submit blogs for review.
-- [ ] Track moderation status and feedback.
-- [ ] Edit own permitted submissions.
-- [ ] Request a new location.
-- [ ] Cannot publish or moderate directly.
-
-### Editor
-- [ ] Access editorial/moderation dashboard.
-- [ ] Review community submissions.
-- [ ] Approve, request changes or reject.
-- [ ] Manage editorial content.
-- [ ] Manage location information within assigned permissions.
-
-### Admin
-- [ ] Manage users and roles.
-- [ ] Manage all blogs and locations.
-- [ ] Manage categories and tags.
-- [ ] Manage moderation and reports.
-- [ ] Manage platform configuration.
-
-### Security requirements
-- [ ] Enforce permissions with Supabase Row Level Security (RLS).
-- [ ] Users can modify only records they own, subject to role rules.
-- [ ] Only authorized editors/admins can moderate or publish community submissions.
-- [ ] Never expose the Supabase service-role key in frontend code.
-- [ ] Validate inputs at application/database boundaries.
-- [ ] Protect private account and moderation information.
-- [ ] Validate uploaded file type, size and ownership.
-- [ ] Keep secrets in environment variables.
-
----
-
-## ♡ 13. Favourites & personal notebook
-
-### Favourites
-- [ ] Save a blog.
-- [ ] Save a location.
-- [ ] View saved blogs and locations.
-- [ ] Remove saved items.
-- [ ] Persist after refresh.
-- [ ] Use `localStorage` for the first MVP.
-- [ ] Consider account-based sync later.
-
-### Personal notebook
-- [ ] Create and edit personal notes.
-- [ ] Save blog/place references.
-- [ ] Create discovery or travel lists.
-- [ ] Add checklist items.
-- [ ] Mark checklist items complete.
-- [ ] Update/delete notes and items.
-- [ ] Persist after refresh.
-- [ ] Use `localStorage` for the first MVP.
-- [ ] Consider account-based sync later.
-
----
-
-## 🖋️ 14. Authors & community
-- [ ] Public author profile `/author/:username`.
-- [ ] Display name, bio and profile image where supplied.
-- [ ] List author's published blogs.
-- [ ] Show author attribution on community articles.
-- [ ] Contributor dashboard for drafts and submissions.
-- [ ] Report inappropriate content.
-- [ ] Report inaccurate location information.
-- [ ] Editor/admin report review.
-- [ ] Basic community publishing guidelines.
-
-### Future community enhancements
-- [ ] Comments and discussions.
-- [ ] Likes and reactions.
-- [ ] Follow authors.
-- [ ] Notifications.
-- [ ] Contributor engagement analytics.
-
----
-
-## 🛠️ 15. Admin & editorial dashboard
-- [ ] Admin overview.
-- [ ] Blog moderation queue.
-- [ ] Blog content management.
-- [ ] Location management.
-- [ ] New-location request review.
-- [ ] Category management.
-- [ ] Tag management.
-- [ ] User and role management.
-- [ ] Report management.
-- [ ] Moderation/audit history.
-- [ ] Safe confirmation for destructive actions.
-- [ ] Loading, empty, error and success states.
-
----
-
-## 🧱 16. Complete page & route inventory
-
-Use reusable templates and dynamic routes instead of creating a separate hard-coded page for every category or city.
-
-| Area | Route | Purpose |
-|---|---|---|
-| Discovery | `/` | Homepage |
-| Discovery | `/explore` | Explore content and places |
-| Discovery | `/category/:slug` | Dynamic category page |
-| Discovery | `/search` | Search results |
-| Discovery | `/about` | About IndiVeya |
-| Blogs | `/blogs` | Blog listing |
-| Blogs | `/blogs/:slug` | Blog detail |
-| Blogs | `/write` | Create blog |
-| Blogs | `/my-blogs` | Contributor dashboard |
-| Blogs | `/blogs/:slug/edit` | Edit permitted blog |
-| Blogs | `/blogs/:slug/preview` | Private preview |
-| Authors | `/author/:username` | Author profile |
-| Locations | `/map` | Interactive map |
-| Locations | `/location/:slug` | Location detail |
-| Destinations | `/destination/:slug` | Destination dashboard |
-| Account | `/login` | Login |
-| Account | `/register` | Registration |
-| Personal | `/favourites` | Saved content |
-| Personal | `/notebook` | Personal notebook |
-| Account | `/profile` | Account profile |
-| Admin | `/admin` | Admin overview |
-| Admin | `/admin/blogs` | Moderation/content management |
-| Admin | `/admin/locations` | Location management |
-| Admin | `/admin/users` | User/role management |
-| Admin | `/admin/categories` | Categories and tags |
-| Admin | `/admin/reports` | Reports |
-| Admin | `/admin/moderation` | Moderation history |
-
-- [ ] Add a not-found page.
-- [ ] Add route-level error handling.
-- [ ] Protect contributor, editor and admin routes appropriately.
-
----
-
-## ⚙️ 17. Technology stack
-
-This is the proposed implementation baseline. Confirm exact package versions during project setup.
-
-| Layer | Technology | Purpose |
-|---|---|---|
-| Frontend | **React** | Component-based UI |
-| Language | **TypeScript** | Type safety |
-| Build tool | **Vite** | Development and production builds |
-| Routing | **React Router** | Page and dynamic routes |
-| Styling | **Tailwind CSS** | Responsive styling |
-| Icons | **Lucide React** | Interface icons |
-| Maps | **Leaflet** | Interactive maps |
-| Map tiles/data | **OpenStreetMap** | Open map ecosystem; follow attribution/tile policies |
-| Backend platform | **Supabase** | Managed backend services |
-| Database | **PostgreSQL (Supabase)** | Relational data |
-| Authentication | **Supabase Auth** | User accounts and sessions |
-| File storage | **Supabase Storage** | Blog and location images |
-| Authorization | **Supabase RLS** | Database-level permissions |
-| Client data | **localStorage** | Initial favourites and notebook |
-| Version control | **Git + GitHub** | Source control |
-| Hosting | **Vercel or equivalent** | Frontend deployment |
-| Unit/component tests | **Vitest + React Testing Library** | Automated tests |
-| Browser tests | **Playwright** | End-to-end journeys |
-| Code quality | **ESLint + Prettier** | Linting and formatting |
-
-### Additional tools/services — evaluate only when needed
-- [ ] Supabase CLI for local development and migrations.
-- [ ] GitHub Actions for automated checks.
-- [ ] Image compression/optimization workflow.
-- [ ] Error monitoring with a suitable free tier.
-- [ ] Email provider for account and moderation notifications.
-- [ ] Search enhancement if PostgreSQL search is insufficient.
-- [ ] Geocoding provider only if needed; check usage limits, licensing and costs first.
-
-### Cost principles
-- [ ] No mandatory paid map API for the MVP.
-- [ ] Prefer open-source libraries.
-- [ ] Start with free tiers and monitor their limits.
-- [ ] Avoid unnecessary third-party API calls.
-- [ ] Optimize and resize images.
-- [ ] Do not promise that a third-party free tier is unlimited or permanent.
-- [ ] Review provider pricing and terms before production use.
-
----
-
-## 🏗️ 18. High-level system architecture
-
-```mermaid
-flowchart TB
-    U["Visitors • Contributors • Editors • Admins"]
-    U --> WEB["React + TypeScript + Vite"]
-    WEB --> ROUTER["React Router"]
-    ROUTER --> FEATURES["Discovery • Blogs • Locations • Map • Community"]
-    FEATURES --> CLIENT["Supabase client"]
-    CLIENT --> AUTH["Supabase Auth"]
-    CLIENT --> DB["PostgreSQL database"]
-    CLIENT --> STORAGE["Supabase Storage"]
-    DB --> RLS["Row Level Security policies"]
-    FEATURES --> MAP["Leaflet map"]
-    MAP --> OSM["OpenStreetMap tiles/data"]
-    FEATURES --> LOCAL["Browser localStorage"]
-    LOCAL --> PERSONAL["MVP favourites & notebook"]
-    GH["GitHub repository"] --> DEPLOY["Frontend deployment"]
-    WEB --> DEPLOY
-```
-
-### Suggested repository structure
-
-```text
-indiveya/
-├── public/
-│   ├── images/
-│   ├── icons/
-│   └── favicon/
-├── src/
-│   ├── app/                 # App setup, router, providers
-│   ├── assets/              # Local visual assets
-│   ├── components/
-│   │   ├── common/
-│   │   ├── navigation/
-│   │   ├── cards/
-│   │   ├── search/
-│   │   ├── map/
-│   │   └── editor/
-│   ├── features/
-│   │   ├── discovery/
-│   │   ├── blogs/
-│   │   ├── publishing/
-│   │   ├── moderation/
-│   │   ├── locations/
-│   │   ├── maps/
-│   │   ├── favourites/
-│   │   └── notebook/
-│   ├── layouts/
-│   ├── pages/
-│   ├── hooks/
-│   ├── services/
-│   ├── types/
-│   ├── utils/
-│   ├── data/
-│   └── styles/
-├── supabase/
-│   ├── migrations/
-│   ├── seed.sql
-│   └── config.toml
-├── tests/
-├── .env.example
-├── .gitignore
-├── package.json
-├── tsconfig.json
-├── vite.config.ts
-└── README.md
-```
-
----
-
-## 🗄️ 19. Database plan
-
-Design the schema, foreign keys, indexes, constraints and RLS policies before relying on production data.
-
-| Table / entity | Responsibility |
+| Layer | Proposed technology |
 |---|---|
-| `profiles` | Public user profile details |
-| `roles` / secure role field | Contributor, editor and admin permissions |
-| `categories` | Main categories |
-| `tags` | Reusable content tags |
-| `blogs` | Article body, author, slug, status and publication data |
-| `blog_categories` | Many-to-many blog/category relationship |
-| `blog_tags` | Many-to-many blog/tag relationship |
-| `locations` | Canonical places, addresses and coordinates |
-| `blog_locations` | Many-to-many blog/location relationship |
-| `blog_images` | Article image metadata |
-| `location_images` | Location image metadata |
-| `moderation_logs` | Reviewer actions, notes and timestamps |
-| `reports` | Reported articles/locations and review status |
+| Frontend | React + TypeScript |
+| Build tooling | Vite |
+| Routing | React Router |
+| Styling | Tailwind CSS |
+| Icons | Lucide React |
+| Maps | Leaflet + OpenStreetMap |
+| Backend platform | Supabase |
+| Database | PostgreSQL |
+| Authentication | Supabase Auth |
+| File storage | Supabase Storage |
+| Authorization | Supabase Row Level Security |
+| Testing | Vitest, React Testing Library and Playwright |
+| Version control | Git + GitHub |
+| Hosting | Vercel or an equivalent platform |
 
-- [ ] Create schema migrations.
-- [ ] Add primary and foreign keys.
-- [ ] Add unique constraints for slugs and identifiers.
-- [ ] Add indexes for search, filters and joins.
-- [ ] Define blog status transitions.
-- [ ] Define location verification/source metadata.
-- [ ] Create RLS policies for every exposed table.
-- [ ] Seed initial categories and destination/place data.
-- [ ] Keep personal favourites/notebook in localStorage for MVP; plan database sync separately if required.
+Technology choices may change after requirements, cost, data quality, scale and provider terms are evaluated.
 
----
+## 🛡️ Trust, quality and privacy principles
 
-## 🧪 20. Quality, privacy and reliability
-- [ ] Public visitors can read only published public content.
-- [ ] Drafts and moderation records are private to authorized users.
-- [ ] RLS blocks unauthorized reads and writes.
-- [ ] Contributors cannot publish directly.
-- [ ] Contributors cannot modify other users' submissions.
-- [ ] Editor/admin actions are permission-checked.
-- [ ] Validate upload type, size and ownership.
-- [ ] Safely render article content.
-- [ ] Validate external URLs and links.
-- [ ] Provide reports for inaccurate/inappropriate content.
-- [ ] Do not fabricate ratings, reviews, prices, hours or contact details.
-- [ ] Mark uncertain/unverified information clearly.
-- [ ] Include map attribution and follow provider policies.
-- [ ] Store secrets in environment variables.
-- [ ] Commit `.env.example`, never real secrets.
-- [ ] Handle network errors, expired sessions and failed uploads.
-- [ ] Optimize images and avoid unnecessary requests.
-- [ ] Test accessibility and keyboard navigation.
-- [ ] Test responsive behaviour.
+- Do not invent ratings, reviews, prices, opening hours, event schedules or contact details.
+- Show the source or verification status of important information where appropriate.
+- Keep public, private, draft and pending content clearly separated.
+- Protect user accounts and personal collections.
+- Enforce permissions on the backend/database, not only in the interface.
+- Validate submitted content, links and uploaded files.
+- Provide ways to report inaccurate, outdated or inappropriate information.
+- Respect location permissions and allow manual location search.
+- Follow map, image and third-party service licensing and usage policies.
+- Make the experience responsive, accessible and understandable.
 
----
+## 🚀 Product development direction
 
-## 🚀 21. Development roadmap — one continuous build
+IndiVeya is currently at the **idea and product-planning stage**. The priority is to make the concept distinctive, useful and feasible before beginning full implementation.
 
-This is an implementation sequence, **not a day-wise schedule**. Build the connected product, not just a homepage mockup.
+1. **Validate the problem:** understand how different people currently discover places, events and experiences.
+2. **Define the product experience:** finalize navigation, discovery feed, categories, search and page journeys.
+3. **Design the data foundation:** model places, events, stories, users, categories and their relationships.
+4. **Build the discovery foundation:** homepage, search, category browsing and place/event pages.
+5. **Connect discovery:** maps, distance, nearby results and story-to-place links.
+6. **Add personal tools:** favourites, collections and a simple planning notebook.
+7. **Introduce community publishing:** contributor submissions, editorial review and moderation.
+8. **Test and launch carefully:** verify data quality, permissions, accessibility, performance and core user journeys.
 
-- [ ] **01 — Project foundation:** Create React + TypeScript + Vite app, install dependencies and configure scripts.
-- [ ] **02 — Design system:** Build typography, palette, spacing, buttons, cards, forms and responsive layout.
-- [ ] **03 — App shell:** Add router, navigation, footer, layouts and error/not-found pages.
-- [ ] **04 — Supabase foundation:** Configure environment, migrations, seed data, authentication and RLS.
-- [ ] **05 — Discovery experience:** Build homepage, category pages, global search and reusable cards.
-- [ ] **06 — Initial content:** Add and verify destination and canonical location data.
-- [ ] **07 — Location engine:** Build location listing, detail pages, nearby places and related content.
-- [ ] **08 — Interactive map:** Add Leaflet, OpenStreetMap, markers, filters, popups and map/location links.
-- [ ] **09 — Blog reading:** Build blog listing, filters, detail pages and related stories.
-- [ ] **10 — Blog/location connection:** Implement canonical place linking and related blogs in both directions.
-- [ ] **11 — Publishing:** Build editor, drafts, images, preview and submission.
-- [ ] **12 — Moderation:** Implement review queue, approval, change requests, rejection and audit history.
-- [ ] **13 — Accounts & profiles:** Add registration, login, roles and author pages.
-- [ ] **14 — Personal workspace:** Add persistent favourites and notebook.
-- [ ] **15 — Admin tools:** Add blog, location, category, user and report management.
-- [ ] **16 — QA:** Test permissions, critical journeys, responsive UI, accessibility and production build.
-- [ ] **17 — Deployment:** Deploy frontend, configure production Supabase and verify live journeys.
+Advanced personalization, social interactions, creator analytics, business dashboards and native mobile apps can be evaluated after the core experience is validated.
 
----
-
-## ✅ 22. Master functionality checklist
-
-Use this as the quick progress tracker. The detailed sections above explain each requirement.
-
-### Foundation & design
-- [ ] Project setup and scripts
-- [ ] Design system and brand identity
-- [ ] Responsive layouts
-- [ ] Navigation and footer
-- [ ] Reusable components
-- [ ] Error, loading and empty states
-
-### Discovery
-- [ ] Homepage
-- [ ] Six category experiences
-- [ ] Explore page
-- [ ] Global search
-- [ ] Destination dashboards
-- [ ] Featured/trending content
-
-### Blogs
-- [ ] Blog listing
-- [ ] Blog detail
-- [ ] Blog search and filters
-- [ ] Rich article editor
-- [ ] Draft saving
-- [ ] Image uploads
-- [ ] Blog preview
-- [ ] Location linking
-- [ ] Related blogs and places
-- [ ] Share/report actions
-
-### Community & moderation
-- [ ] Registration and login
-- [ ] Contributor dashboard
-- [ ] Community blog submission
-- [ ] Editorial publishing
-- [ ] Review queue
-- [ ] Approve/publish
-- [ ] Request changes
-- [ ] Reject/archive
-- [ ] Moderation history
-- [ ] Author profiles
-
-### Locations & map
-- [ ] Canonical location records
-- [ ] Location discovery/listing
-- [ ] Location detail pages
-- [ ] Blog ↔ location relationship
-- [ ] Leaflet/OpenStreetMap integration
-- [ ] Map markers and popups
-- [ ] Map filters and search
-- [ ] Nearby places
-- [ ] Related blogs on location pages
-- [ ] Five initial destination dashboards
-
-### Personal workspace
-- [ ] Favourites
-- [ ] Notebook
-- [ ] Notes and checklists
-- [ ] Persistent local storage
-
-### Admin, security & delivery
-- [ ] Admin dashboard
-- [ ] Blog management
-- [ ] Location management
-- [ ] Category/tag management
-- [ ] User/role management
-- [ ] Reports
-- [ ] RLS policies
-- [ ] Upload validation
-- [ ] Unit/component tests
-- [ ] End-to-end tests
-- [ ] Production build
-- [ ] Deployment
-- [ ] Live-site verification
-
----
-
-## 🎯 23. Definition of done — prove the journey works
-
-A feature is **not complete just because its screen exists**. Mark it complete only after its expected behaviour is implemented and verified.
-
-### Critical journey A — discover and visit
-- [ ] Homepage loads discovery content.
-- [ ] Search finds a relevant blog or place.
-- [ ] A published blog opens.
-- [ ] Clicking a place in the blog opens the correct canonical location.
-- [ ] Location page shows available information and related blogs.
-- [ ] Map shows the same location at its available coordinates.
-- [ ] Marker opens the same location detail page.
-- [ ] Nearby discovery links work.
-
-### Critical journey B — community publishing
-- [ ] Contributor can register and sign in.
-- [ ] Contributor can create and save a draft.
-- [ ] Contributor can submit a blog.
-- [ ] Submission becomes `pending_review`.
-- [ ] Public visitor cannot see pending content.
-- [ ] Editor can approve and publish.
-- [ ] Published article becomes publicly visible.
-- [ ] Editor can request changes with a note.
-- [ ] Contributor can revise and resubmit.
-- [ ] Editor can reject/archive where authorized.
-- [ ] Moderation history is retained.
-
-### Critical journey C — personal workspace
-- [ ] User can save and remove blogs.
-- [ ] User can save and remove locations.
-- [ ] Favourites persist after refresh.
-- [ ] Notebook notes persist after refresh.
-- [ ] Checklist items can be added, edited and completed.
-
-### Critical journey D — secure delivery
-- [ ] RLS blocks unauthorized access.
-- [ ] Contributors cannot publish directly.
-- [ ] Contributors cannot edit another user's content.
-- [ ] Admin/editor actions require correct permissions.
-- [ ] Upload validation works.
-- [ ] No secrets are exposed or committed.
-- [ ] Invalid routes and failed requests are handled.
-- [ ] Mobile layout is tested.
-- [ ] Production build succeeds.
-- [ ] Main journeys are verified on the deployed app.
-
----
-
-## 🌱 24. Future possibilities
-
-These are ideas for later versions, not prerequisites for the first MVP.
-
-- [ ] Comments and community discussions.
-- [ ] Likes and reactions.
-- [ ] Follow creators.
-- [ ] Notifications and moderation alerts.
-- [ ] Personalized discovery recommendations.
-- [ ] Advanced popularity/trending signals.
-- [ ] Account-synced favourites and notebook.
-- [ ] User-submitted place reviews with moderation.
-- [ ] Events and experience listings.
-- [ ] Multilingual content.
-- [ ] PWA/mobile application.
-- [ ] Creator analytics.
-- [ ] Advanced map layers and route planning.
-
----
-
-## 🤝 25. How we will build IndiVeya
-
-This project will be developed incrementally through ideas, prompts and verified implementation steps.
-
-1. The product owner shares a feature idea or requirement.
-2. Inspect the existing repository and understand current code before editing.
-3. Check how the feature fits the architecture and this README.
-4. Implement the real feature and connect it to the required data flow.
-5. Run relevant tests, lint checks and production build.
-6. Fix regressions before moving forward.
-7. Update this README checklist only when the feature is implemented and verified.
-8. Report what changed, what was tested, known issues and what remains.
-
-### Working principles
-- Build a real, working product — not only a static mockup.
-- Keep code modular, readable and maintainable.
-- Preserve existing working functionality.
-- Avoid unnecessary dependencies and paid services.
-- Ask for approval before materially changing product direction.
-- Never claim a test passed unless it was run.
-- Never mark an incomplete feature as complete.
-- Keep the blog → canonical location → map → related discovery journey central.
-
----
-
-## 📌 26. Current project status
+## 📌 Current project status
 
 | Area | Status |
 |---|---|
-| Product idea and summary | Documented |
-| Temporary project name | IndiVeya |
-| Publishing model | Editorial + community |
-| Homepage direction | Hybrid Magazine + Discovery |
-| Initial destinations | Agra, Jaipur, Delhi, Varanasi, Goa |
-| Master functionality scope | Documented |
-| Repository/application | Not yet confirmed as created |
-| Implementation | Not yet started |
-| Testing | Pending |
-| Deployment | Pending |
+| Product idea | Documented |
+| Product name | IndiVeya |
+| Audience | Everyone — all types of explorers |
+| Product direction | All-in-one discovery and exploration |
+| Main discovery categories | Defined at concept level |
+| Events and activities | Included in the product vision |
+| Editorial + community model | Proposed |
+| Initial destination examples | Selected |
+| Technical direction | Proposed |
+| Application implementation | Not started |
+| Testing and deployment | Not started |
 
-### Current status checklist
-- [x] Product concept documented.
-- [x] Temporary name selected: **IndiVeya**.
-- [x] Hybrid editorial + community publishing model selected.
-- [x] Hybrid Magazine + Discovery design direction selected.
-- [x] Initial five destinations selected.
-- [x] Initial functionality and technology scope documented.
+## 🤝 Product principles
+
+1. **One app, many needs:** serve different people without making the experience confusing.
+2. **Discovery before navigation:** help users find something worth exploring before asking them to navigate.
+3. **Useful information in one journey:** reduce unnecessary switching between platforms.
+4. **Connected content:** stories, places, events and maps should lead naturally to one another.
+5. **Trust over volume:** accurate and transparent information matters more than having the most listings.
+6. **Community with accountability:** make it easy to contribute while keeping moderation and quality controls.
+7. **Build with purpose:** prioritize features that solve real user problems.
+
+---
+
+<div align="center">
+
+**IndiVeya — Discover more than a destination. Discover what is around you.**
+
+*An idea in progress. A connected world of discovery to build.*
+
+</div>
