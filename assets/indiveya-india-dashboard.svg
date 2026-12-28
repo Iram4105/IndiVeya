@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="680" viewBox="0 0 1600 680" role="img" aria-labelledby="title desc">
+<title id="title">IndiVeya — Discover India</title>
+<desc id="desc">A colorful illustrated dashboard banner showing a stylized map of India, connected discovery pins, and motifs representing heritage, nature, food, shopping, and events across India.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff5e8"/><stop offset=".52" stop-color="#fce8d5"/><stop offset="1" stop-color="#e4f3e9"/></linearGradient>
+  <linearGradient id="saffron" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb15c"/><stop offset="1" stop-color="#e87536"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#58a77b"/><stop offset="1" stop-color="#176b51"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#70452f" flood-opacity=".16"/></filter>
+  <clipPath id="mapClip"><path d="M805 105 L852 126 875 162 918 176 930 207 968 224 957 254 984 279 961 311 974 340 944 364 933 405 900 425 883 464 853 480 835 523 804 565 779 542 761 500 729 480 716 444 686 421 675 383 645 362 651 327 622 303 638 269 622 242 650 219 664 183 704 174 723 146 758 144 776 116 Z"/></clipPath>
+</defs>
+<rect width="1600" height="680" rx="38" fill="url(#bg)"/>
+<circle cx="1420" cy="90" r="150" fill="#f4c78e" opacity=".24"/>
+<circle cx="140" cy="600" r="210" fill="#9cc9a8" opacity=".22"/>
+<path d="M0 510 C240 420 340 670 590 570 S1010 450 1260 570 S1480 620 1600 520 V680 H0Z" fill="#dceee1" opacity=".72"/>
+<g opacity=".16" fill="none" stroke="#c06d40" stroke-width="2">
+ <path d="M40 110h230M40 132h160M1280 540h250M1350 562h180"/>
+ <circle cx="1470" cy="170" r="58"/><circle cx="1470" cy="170" r="38"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="105" y="205" font-size="27" font-weight="700" letter-spacing="5" fill="#a85b36">YOUR INDIA, CONNECTED</text>
+ <text x="100" y="300" font-size="76" font-weight="800" fill="#263d35">Discover</text>
+ <text x="100" y="386" font-size="76" font-weight="800" fill="#263d35">India,</text>
+ <text x="100" y="472" font-size="76" font-weight="800" fill="#d8753e">your way.</text>
+ <text x="105" y="535" font-size="25" fill="#53675d">Places · Food · Culture · Events · Stories</text>
+ <text x="105" y="590" font-size="20" fill="#718278">One platform. Countless local discoveries.</text>
+</g>
+<g filter="url(#shadow)">
+ <path d="M805 105 L852 126 875 162 918 176 930 207 968 224 957 254 984 279 961 311 974 340 944 364 933 405 900 425 883 464 853 480 835 523 804 565 779 542 761 500 729 480 716 444 686 421 675 383 645 362 651 327 622 303 638 269 622 242 650 219 664 183 704 174 723 146 758 144 776 116 Z" fill="#fffaf1" stroke="#d77a42" stroke-width="7"/>
+ <g clip-path="url(#mapClip)">
+  <rect x="610" y="95" width="390" height="480" fill="#f9e6cf"/>
+  <path d="M610 95H1000V255C880 225 760 260 610 220Z" fill="#f7b16b"/>
+  <path d="M610 250C760 290 850 260 1000 290V410C850 380 740 430 610 390Z" fill="#fff0d9"/>
+  <path d="M610 400C770 430 860 395 1000 435V580H610Z" fill="#80b990"/>
+  <g stroke="#fffaf2" stroke-width="5" opacity=".85" fill="none"><path d="M650 180L930 470M680 130L850 530M630 300L970 300M640 400L950 400"/></g>
+ </g>
+</g>
+<g fill="none" stroke="#8c674a" stroke-width="4" stroke-dasharray="8 12" opacity=".9">
+ <path d="M740 245 Q815 190 865 285 T790 420 T850 495"/>
+</g>
+<g>
+ <circle cx="740" cy="245" r="18" fill="#d96f3d" stroke="#fff" stroke-width="7"/>
+ <circle cx="865" cy="285" r="18" fill="#397d5b" stroke="#fff" stroke-width="7"/>
+ <circle cx="790" cy="420" r="18" fill="#d96f3d" stroke="#fff" stroke-width="7"/>
+ <circle cx="850" cy="495" r="18" fill="#397d5b" stroke="#fff" stroke-width="7"/>
+</g>
+<g filter="url(#shadow)">
+ <rect x="1060" y="145" width="390" height="105" rx="24" fill="#fffaf4"/>
+ <rect x="1060" y="282" width="390" height="105" rx="24" fill="#fffaf4"/>
+ <rect x="1060" y="419" width="390" height="105" rx="24" fill="#fffaf4"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <g fill="#d8753e"><circle cx="1118" cy="197" r="24"/></g><text x="1118" y="206" text-anchor="middle" font-size="25" fill="#fff">⌖</text>
+ <text x="1160" y="190" font-size="23" font-weight="700" fill="#2f463b">Find places</text><text x="1160" y="220" font-size="17" fill="#718278">Landmarks · Cafes · Hidden gems</text>
+ <circle cx="1118" cy="334" r="24" fill="#4e966b"/><text x="1118" y="342" text-anchor="middle" font-size="24" fill="#fff">✦</text>
+ <text x="1160" y="327" font-size="23" font-weight="700" fill="#2f463b">Explore experiences</text><text x="1160" y="357" font-size="17" fill="#718278">Culture · Nature · Local life</text>
+ <circle cx="1118" cy="471" r="24" fill="#e7a34f"/><text x="1118" y="479" text-anchor="middle" font-size="24" fill="#fff">▣</text>
+ <text x="1160" y="464" font-size="23" font-weight="700" fill="#2f463b">What's happening</text><text x="1160" y="494" font-size="17" fill="#718278">Events · Stories · Community</text>
+</g>
+<text x="1440" y="625" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#6b8877">INDIVEYA  ·  DISCOVER. EXPLORE. BELONG.</text>
+</svg>
