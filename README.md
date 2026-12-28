@@ -13,6 +13,16 @@
 
 </div>
 
+<p align="center">
+  <img src="https://images.unsplash.com/photo-1786596552094-a24a0af83c21?auto=format&fit=crop&w=1000&q=80" alt="Taj Mahal in Agra, India" width="32%" />
+  <img src="https://images.unsplash.com/photo-1763292485184-6604a39d88c5?auto=format&fit=crop&w=1000&q=80" alt="Hawa Mahal illuminated at night in Jaipur" width="32%" />
+  <img src="https://images.unsplash.com/photo-1763291966927-740c48e6afe5?auto=format&fit=crop&w=1000&q=80" alt="Traditional textiles at a Jaipur market" width="32%" />
+</p>
+
+<p align="center">
+  <sub>Visual inspiration: <a href="https://unsplash.com/photos/taj-mahal-in-agra-india-NvLgRIoN4NY">Agra</a> · <a href="https://unsplash.com/photos/ornate-building-facade-illuminated-at-night-with-people-cPjB6fBupzk">Jaipur heritage</a> · <a href="https://unsplash.com/photos/people-browse-colorful-textiles-at-a-busy-market-stall-BnD28_26kQo">Jaipur markets</a> (Unsplash)</sub>
+</p>
+
 ---
 
 ## 🌏 What is IndiVeya?
